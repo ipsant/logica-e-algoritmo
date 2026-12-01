@@ -19,7 +19,7 @@ algoritmo "Controle do salario mensal"
 
 var
 
-    salario, moradia, alim, transp: real
+    salario, moradia, alim, transp, out: real
     total_desp, saldo, reserva: real
 
 inicio
