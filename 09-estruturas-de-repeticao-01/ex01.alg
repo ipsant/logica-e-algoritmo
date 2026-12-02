@@ -7,8 +7,9 @@ var
 inicio
 
     contador <- 0
-    enquanto (verdadeiro) faca
-        escreval ("true")
+    enquanto (contador <= 10) faca
+        escreval (contador)
+        contador <- contador + 1
     fimenquanto
 
 fimalgoritmo
