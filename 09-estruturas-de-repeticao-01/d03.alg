@@ -4,24 +4,37 @@ algoritmo "Melhor aluno"
 // INFORMAR NOME DO ALUNO COM MELHOR APROVEITAMENTO E NOTA
 var
 
-    qnt, valor: inteiro
-    nota: real
-    nome: caractere
+    qntAluno, cont: inteiro
+    nota, melhorNota: real
+    aluno, melhorAluno: caractere
 
 inicio
 
-    valor <- 1
-    escreval ("------------------------")
+    escreval ("--------------")
+    escreval ("   MELHOR ALUNO   ")
+    escreval ("--------------")
     escreva ("Quantidade de alunos: ")
-    leia (qnt)
-    escreval ("------------------------")
-    
-    enquanto (valor <= qnt) faca
-        escreva ("Nome do aluno: ")
-        leia (nome)
-        escreva ("Nota do aluno: ")
+    leia (qntAluno)
+    cont <- 0
+
+    enquanto (qntAluno > cont) faca
+        cont <- cont + 1
+        escreva ("Nome do ", cont, " º aluno: ")
+        leia (aluno)
+        escreva ("Nota do ", cont, " º aluno: ")
         leia (nota)
-        escreval ("------------------------")
-        valor <- valor + 1
+
+        se (cont = 1) entao
+            melhorNota <- nota
+            melhorAluno <- aluno
+        senao
+            se (nota > melhorNota) entao
+                melhorNota <- nota
+                melhorAluno <- aluno
+            fimse
+        fimse
+
     fimenquanto
+    escreval ("Informações de alunos coletadas.")
+    escreval ("Aluno(a) com melhor nota: ", melhorAluno, " com nota ", melhorNota)
 fimalgoritmo
