@@ -2,7 +2,6 @@ algoritmo "Contador com menu"
 
 var
     opcao, cont: inteiro
-    r: caractere
 
 inicio
     repita
@@ -12,6 +11,7 @@ inicio
     escreval ("| [1] De 1 a 10 |")
     escreval ("| [2] De 10 a 1 |")
     escreval ("| [3] Sair      |")
+    escreva ("Escolha uma opção: ")
     leia (opcao)
 
     // CONTAR DE 1 A 10
@@ -20,14 +20,14 @@ inicio
         caso 1
             cont <- 1
             repita
-                escreva (cont, ".. ")
+                escreval (cont, ".. ")
                 cont <- cont + 1
             ate (cont > 10)
 
         caso 2
             cont <- 10
             repita
-                escreva (cont, ".. ")
+                escreval (cont, ".. ")
                 cont <- cont - 1
             ate (cont < 1)
 
@@ -37,8 +37,6 @@ inicio
         outrocaso
           escreval ("Opção inválida. Tente novamente")
     fimescolha
-    escreva ("COntinuar? [s/n] ")
-    leia (r)
-    ate (r = "n")
+    ate (opcao = 3)
 
 fimalgoritmo
