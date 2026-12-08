@@ -3,7 +3,6 @@ algoritmo "Contador com menu"
 var
 
     opcao, cont: inteiro
-    r: caractere
 
 inicio
 
@@ -17,23 +16,20 @@ inicio
     cont <- 1
 
     // CONTAR DE 1 A 10
-    repita
-        escolha (opcao)
-            caso 1
-                repita
-                    escreva (cont, ".. ")
-                    cont <- cont + 1
-                ate (cont > 10)
 
-            caso 2
-                repita
-                    cont <- 10
-                    escreva (cont, ".. ")
-                    cont <- cont - 1
-                ate (cont < 1)
+    escolha (opcao)
+        caso 1
+            repita
+                escreva (cont, ".. ")
+                cont <- cont + 1
+            ate (cont > 10)
 
-        fimescolha
-    escreva ("Continuar? [s/n] ")
-    ate (r = "n")
+        caso 2
+            repita
+                cont <- 10
+                escreva (cont, ".. ")
+                cont <- cont - 1
+            ate (cont < 1)
+    fimescolha
 
 fimalgoritmo
