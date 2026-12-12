@@ -1,16 +1,19 @@
 algoritmo "Sequência de Fibonacci"
-// Contar 15 números a partir de 0 e 1
+// Contar 15 repetições
 // CADA TERMO É CALCULADO PELA SOMA DOS DOIS ANTERIORES
 var
 
-    n1, n2, fi: inteiro
+    cont, n1, n2, fi: inteiro
 
 inicio
 
-    para n1 <- 0 ate 15 faca
-        n2 <- 1
-        fi <- n1 + n2
+    n1 <- 0
+    n2 <- 1
+    para cont <- 1 ate 15 faca
         escreva (fi, " ")
+        fi <- n1 + n2
+        n1 <- n2
+        n2 <- fi
 
     fimpara
 
