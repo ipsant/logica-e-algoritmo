@@ -1,17 +1,23 @@
 algoritmo "Nome do Programa"
-// Disciplina  :  [Linguagem e Lógica de Programação]
-// Professor   : [Nome do Professor]
-// Descrição   : Aqui você descreve o que o programa faz! (função)
-// Autor(a)    : Nome do(a) aluno(a)
-// Data atual  : ${DATA_ATUAL}/${MES_ATUAL}/${ANO_ATUAL}
-var
 
-teste: caractere
+
+var
+    mat: vetor [1..3, 1..2] de inteiro
+    l, c: inteiro
 
 inicio
+    para l <- 1 ate 3 faca
+        para c <- 1 ate 2 faca
+            escreva ("Digite o valor da posição [ ", l, ", ", c, " ] : ")
+            leia(mat[l,c])
+        fimpara
+    fimpara
 
-teste <- "Este é um teste."
-escreval ("Variável Teste")
-escreva ("O valor da variável TESTE é: " + teste)
+    para l <- 1 ate 3 faca
+        para c <- 1 ate 2 faca
+            escreva (mat[l,c])
+        fimpara
+        escreval ()
+    fimpara
 
 fimalgoritmo
